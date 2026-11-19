@@ -57,7 +57,7 @@ locals {
 
 
   lxc_k3s_token             = "SECRET123"
-  lxc_kubevip_version       = "v1.2.4" # https://github.com/kube-vip/kube-vip/releases
+  lxc_kubevip_version       = "v1.3.1" # https://github.com/kube-vip/kube-vip/releases
   lxc_kubevip_ip_start      = 90
   lxc_kubevip_ip_end        = 100
 
